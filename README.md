@@ -47,19 +47,19 @@ Full-stack car rental web application built on the MERN stack, contributed from 
 
 ### Ecommerce-react-Project
 
-E-commerce project built with React.
+Responsive e-commerce front end with product listings, product pages, cart and checkout. Built with React, JavaScript and Tailwind CSS.
 
 - Repository: https://github.com/waqarulhassan786/Ecommerce-react-Project
 
 ### instagram-clone
 
-Instagram clone built with JavaScript.
+Instagram clone built with JavaScript, with separate backend and frontend.
 
 - Repository: https://github.com/waqarulhassan786/instagram-clone
 
 ### foodie-app
 
-Food app project built with JavaScript.
+Food app built with React and Vite.
 
 - Repository: https://github.com/waqarulhassan786/foodie-app
 
@@ -69,7 +69,7 @@ More of my work is on my portfolio: https://waqar-port-folio.vercel.app/
 
 Alongside development, I offer video editing and AI video editing for businesses and creators.
 
-This is a separate service from my development work. If you need a video project edited, message me on LinkedIn or through my portfolio to discuss your project, timeline and style — I will share relevant samples for your brief on request.
+This is a separate service from my development work. If you need a video project edited, message me on LinkedIn or through my portfolio to discuss your project, timeline and style. I will share relevant samples for your brief on request.
 
 I have not linked a public showreel here, so please ask directly rather than relying on a third-party link in my name.
 
