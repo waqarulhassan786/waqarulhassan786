@@ -14,7 +14,7 @@ Most of my work is on the MERN stack. I build applications with authentication, 
 
 Alongside development, I have also coordinated delivery: turning client requirements into clear technical tasks, estimating effort, and keeping work on schedule. That background helps me communicate clearly with clients and ship on time, but development is my focus.
 
-- MERN Stack Developer at Codings First, Jun 2024 to Present
+- MERN Stack Developer at Codings First, Jun 2024 to Oct 2026
 - Full Stack Developer at Codes Thinker, Apr 2023 to May 2024
 - BS Software Engineering, CGPA 3.5, The Islamia University of Bahawalpur
 
